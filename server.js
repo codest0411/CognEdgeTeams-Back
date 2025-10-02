@@ -26,6 +26,7 @@ app.use(helmet())
 app.use(cors({
   origin: [
     process.env.FRONTEND_URL || 'http://localhost:5173',
+    'https://cogn-edge-teams-front.vercel.app',
     'http://127.0.0.1:52292',
     'http://localhost:52292',
     /^http:\/\/127\.0\.0\.1:\d+$/,
@@ -92,6 +93,7 @@ const io = new Server(httpServer, {
   cors: {
     origin: [
       process.env.FRONTEND_URL || 'http://localhost:5173',
+      'https://cogn-edge-teams-front.vercel.app',
       'http://127.0.0.1:52292',
       'http://localhost:52292',
       /^http:\/\/127\.0\.0\.1:\d+$/,
